@@ -1,0 +1,4 @@
+interface:
+  display_name: "智企-10万+标题 Skill"
+  short_description: "自动识别平台场景与字数，生成、评分并筛选高潜力中文标题"
+  default_prompt: "Use $zhiqi-100k-title-skill to infer my publishing scenario and generate appropriately sized, scored, risk-checked Chinese title candidates."
